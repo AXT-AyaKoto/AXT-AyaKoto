@@ -7,23 +7,14 @@
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=AXT-AyaKoto&theme=tokyonight&rank_icon=github)](https://github.com/anuraghazra/github-readme-stats)
 
-2006年2月23日生まれ、19歳(2025年2月23日時点)。
+2006年2月23日生まれ、20歳(2026年2月23日時点)。
 
-## Introduction
+## Account/Organizations
 
-### 綾坂こと (Ayasaka-Koto)
-
-―― *Hello, "XXXXXX" World!*
-
-Webサイトやアプリケーションの制作、文章・画像・音声・動画等のコンテンツ制作を行う「クリエイター」。  
-AyaExpTechの主導者であると同時に、プロジェクトの開発担当としても活動する。
-
-### AyagawaP
-
-―― *Curiosity cannot stop.*
-
-各種プロジェクトにおいて、全体のコンセプトや方向性を司る「プロデューサー」。
-AyaExpTech全体を含むプロジェクトにおいて、そのプロデュースを担当する。 
+- [AXT-AyaKoto](https://github.com/AXT-AyaKoto?tab=repositories): 個人アカウント。完成度の低いものや突貫工事、一発ネタ、検証など。
+- [AXT-Studio](https://github.com/orgs/AXT-Studio/repositories): AyaExpTech名義。一定以上の品質を保証するもの、1作品として完成しているものなど。
+- [holorhysm-creator-team](https://github.com/orgs/holorhysm-creator-team/repositories): holorhysm (開発中……)
+- [AyaExpTech](https://github.com/orgs/AyaExpTech/repositories), [holorhysm](https://github.com/orgs/holorhysm/repositories): 旧Organization。将来的に廃止予定。
 
 ## Pronouns
 
