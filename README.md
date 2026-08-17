@@ -17,3 +17,6 @@ TypeScript・JavaScriptを主軸に、Webツール、ブラウザ拡張機能、
 - AtCoder In-Browser Playground (AtCoder向けコード編集・テスト環境ブラウザ拡張機能)
     - GitHub Repo: [`AXT-Studio/AtCoder-InBrowser-Playground`](https://github.com/AXT-Studio/AtCoder-InBrowser-Playground)
     - Install: [Firefox Add-ons](https://addons.mozilla.org/ja/firefox/addon/atcoder-in-browser-playground/) / [Chrome Web Store](https://chromewebstore.google.com/detail/atcoder-in-browser-playgr/peebgngcbbimicflmefcmbobenpfbnok)
+- AyaExpTech OriginStorage (IndexedDBのLocalStorage風ラッパー)
+    - GitHub Repo: [`AXT-Studio/OriginStorage`](https://github.com/AXT-Studio/OriginStorage)
+    - JSR Package: [`@ayaexptech/originstorage`](https://jsr.io/@ayaexptech/originstorage)
