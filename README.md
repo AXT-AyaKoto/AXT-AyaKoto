@@ -2,7 +2,15 @@
 
 TypeScript・JavaScriptを主軸に、Webツール、ブラウザ拡張機能、アルゴリズム・データ構造ライブラリを個人開発しています。
 
-<img src="https://cdn.jsdelivr.net/gh/AXT-AyaKoto/AXT-AyaKoto@master/images/icon.png" height="100"> <img src="https://cdn.jsdelivr.net/gh/AXT-AyaKoto/AXT-AyaKoto@master/images/Logo_AXTstyle.png" height="100">
+<p align="center">
+    <img src="https://cdn.jsdelivr.net/gh/AXT-AyaKoto/AXT-AyaKoto@master/images/icon.png" height="100"> <img src="https://cdn.jsdelivr.net/gh/AXT-AyaKoto/AXT-AyaKoto@master/images/Logo_AXTstyle.png" height="100">
+</p>
+
+<p align="center">
+    <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=ts,wasm,js,css,html,vscode,git,github,cloudflare" />
+    </a>
+</p>
 
 ## Links
 
