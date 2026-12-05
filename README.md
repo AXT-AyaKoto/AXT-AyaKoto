@@ -3,7 +3,7 @@
 TypeScript・JavaScriptを主軸に、Webツール、ブラウザ拡張機能、アルゴリズム・データ構造ライブラリを個人開発しています。
 
 <p align="center">
-    <img src="https://cdn.jsdelivr.net/gh/AXT-AyaKoto/AXT-AyaKoto@master/images/icon.png" height="100"> <img src="https://cdn.jsdelivr.net/gh/AXT-AyaKoto/AXT-AyaKoto@master/images/Logo_AXTstyle.png" height="100">
+    <img src="https://axtech.dev/icons/Ayasaka-Koto/real.png" height="100"> <img src="https://axtech.dev/icons/Ayasaka-Koto/remake-2026.svg" height="100">
 </p>
 
 <p align="center">
