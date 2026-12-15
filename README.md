@@ -22,7 +22,7 @@ TypeScript・JavaScriptを主軸に、Webツール、ブラウザ拡張機能、
 - AyaExpTech Arcane (データ構造・アルゴリズムライブラリ)
     - GitHub Repo: [`AXT-Studio/Arcane`](https://github.com/AXT-Studio/Arcane)
     - JSR Package: [`@ayaexptech/arcane`](https://jsr.io/@ayaexptech/arcane)
-- AyaExpTech Arcane (競技プログラミング向けコード編集・テスト環境ブラウザ拡張機能)
+- AyaExpTech Alcove (競技プログラミング向けコード編集・テスト環境ブラウザ拡張機能)
     - GitHub Repo: [`AXT-Studio/Alcove`](https://github.com/AXT-Studio/Alcove)
     - Install: [Firefox Add-ons](https://addons.mozilla.org/ja/firefox/addon/ayaexptech-alcove/) / [Chrome Web Store](https://chromewebstore.google.com/detail/ayaexptech-alcove/deefnlmiedjalbkeanfclcbhkpkpnjfh)
 - AyaExpTech OriginStorage (IndexedDBのLocalStorage風ラッパー)
